@@ -3159,6 +3159,11 @@
         "date": "2026-10-31",
         "seconds": 0,
         "completed": false
+      },
+      {
+        "date": "2026-11-27",
+        "seconds": 0,
+        "completed": false
       }
     ]
   },
