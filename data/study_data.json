@@ -25,8 +25,7 @@
     "business": {
       "learned": [],
       "mastered": [],
-      "totalSeconds": 0,
-      "unlocked": true
+      "totalSeconds": 0
     },
     "checkIns": []
   },
@@ -51,8 +50,7 @@
     "business": {
       "learned": [],
       "mastered": [],
-      "totalSeconds": 0,
-      "unlocked": true
+      "totalSeconds": 0
     },
     "checkIns": []
   },
@@ -77,8 +75,7 @@
     "business": {
       "learned": [],
       "mastered": [],
-      "totalSeconds": 0,
-      "unlocked": true
+      "totalSeconds": 0
     },
     "checkIns": []
   },
@@ -126,8 +123,7 @@
     "business": {
       "learned": [],
       "mastered": [],
-      "totalSeconds": 0,
-      "unlocked": true
+      "totalSeconds": 0
     },
     "checkIns": []
   },
@@ -152,8 +148,7 @@
     "business": {
       "learned": [],
       "mastered": [],
-      "totalSeconds": 0,
-      "unlocked": true
+      "totalSeconds": 0
     },
     "checkIns": []
   },
@@ -178,8 +173,7 @@
     "business": {
       "learned": [],
       "mastered": [],
-      "totalSeconds": 0,
-      "unlocked": true
+      "totalSeconds": 0
     },
     "checkIns": []
   },
@@ -213,21 +207,12 @@
         "7": "2026-07-21",
         "8": "2026-07-21",
         "9": "2026-07-21",
-        "10": "2026-07-21",
-        "11": "2026-09-17",
-        "12": "2026-09-17",
-        "13": "2026-09-17",
-        "14": "2026-09-17",
-        "15": "2026-09-17"
+        "10": "2026-07-21"
       },
       "mastered": [],
       "monthlyTests": [],
-      "readIndex": 15,
-      "speakScores": {
-        "11": {
-          "phrase": 35.0
-        }
-      },
+      "readIndex": 10,
+      "speakScores": {},
       "spellIndex": 0,
       "totalSeconds": 0,
       "weeklyTests": [],
@@ -256,19 +241,6 @@
           "e2": true,
           "e1": true,
           "p": true
-        },
-        "11": {
-          "e1": true
-        },
-        "13": {
-          "e1": true,
-          "p": true
-        },
-        "14": {
-          "p": true
-        },
-        "16": {
-          "p": true
         }
       },
       "audioDoneDate": {
@@ -282,36 +254,13 @@
         "1",
         "2"
       ],
-      "learnedDates": {
-        "1": "2026-08-29"
-      },
+      "learnedDates": {},
       "mastered": [
         "1"
       ],
       "monthlyTests": [],
-      "readIndex": 1,
-      "speakScores": {
-        "1": {
-          "s0": 100.0,
-          "s1": 84.0,
-          "s2": 100.0,
-          "s3": 81.0,
-          "s4": 83.0,
-          "s5": 83.0
-        },
-        "2": {
-          "s0": 100.0,
-          "s1": 80.0,
-          "s2": 80.0,
-          "s3": 84.0,
-          "s4": 94.0,
-          "s5": 85.0,
-          "s6": 81.0,
-          "s7": 27.0,
-          "s8": 56.0,
-          "s9": 76.0
-        }
-      },
+      "readIndex": 0,
+      "speakScores": {},
       "spellIndex": 0,
       "totalSeconds": 0,
       "unlocked": true,
@@ -324,9 +273,6 @@
           "b_1_2": true,
           "b_1_4": true,
           "b_1_5": true
-        },
-        "2": {
-          "b_2_0": true
         }
       },
       "audioDoneDate": {
@@ -423,7 +369,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -449,7 +395,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -2237,10 +2183,6 @@
           "phrase": 80.0,
           "ex3": 86.0
         },
-        "16": {
-          "ex1": 20.0,
-          "phrase": 85.0
-        },
         "8": {
           "ex1": 82.0,
           "ex2": 86.0,
@@ -2251,19 +2193,19 @@
           "ex1": 86.0,
           "ex2": 82.0,
           "ex3": 84.0,
-          "phrase": 100.0
+          "phrase": 100
         },
         "11": {
-          "ex1": 100.0,
+          "ex1": 100,
           "ex2": 81.0,
           "ex3": 87.0,
-          "phrase": 100.0
+          "phrase": 100
         },
         "12": {
           "ex1": 80.0,
           "ex2": 84.0,
-          "ex3": 100.0,
-          "phrase": 100.0
+          "ex3": 100,
+          "phrase": 100
         },
         "13": {
           "ex1": 89.0,
@@ -2283,13 +2225,17 @@
           "ex3": 69.0,
           "phrase": 92.0
         },
+        "16": {
+          "ex1": 20.0,
+          "phrase": 85.0
+        },
         "18": {
-          "phrase": 100.0
+          "phrase": 100
         },
         "19": {
-          "phrase": 100.0,
           "ex1": 80.0,
-          "ex2": 34.0
+          "ex2": 34.0,
+          "phrase": 100
         },
         "20": {
           "phrase": 80.0
@@ -2297,38 +2243,38 @@
         "21": {
           "ex1": 85.0,
           "ex2": 84.0,
-          "phrase": 84.0,
-          "ex3": 82.0
+          "ex3": 82.0,
+          "phrase": 84.0
         },
         "22": {
-          "phrase": 100.0,
-          "ex1": 22.0
+          "ex1": 22.0,
+          "phrase": 100
         },
         "23": {
           "ex1": 17.0,
           "phrase": 80.0
         },
         "24": {
-          "phrase": 100.0,
-          "ex1": 86.0
+          "ex1": 86.0,
+          "phrase": 100
         },
         "25": {
-          "phrase": 100.0
+          "phrase": 100
         },
         "27": {
           "phrase": 82.0
         },
-        "126": {
-          "phrase": 100.0
-        },
-        "135": {
-          "phrase": 100.0
-        },
-        "850": {
-          "phrase": 0.0
-        },
         "114": {
           "phrase": 70.0
+        },
+        "126": {
+          "phrase": 100
+        },
+        "135": {
+          "phrase": 100
+        },
+        "850": {
+          "phrase": 0
         }
       },
       "spellIndex": 48,
@@ -2474,19 +2420,16 @@
           "e1": true,
           "p": true
         },
-        "54": {
-          "p": true
-        },
         "21": {
-          "p": true,
           "e1": true,
           "e2": true,
-          "e3": true
+          "e3": true,
+          "p": true
         },
         "22": {
-          "p": true,
           "e1": true,
-          "e2": true
+          "e2": true,
+          "p": true
         },
         "23": {
           "e1": true,
@@ -2507,6 +2450,9 @@
           "e1": true,
           "e2": true,
           "e3": true,
+          "p": true
+        },
+        "54": {
           "p": true
         },
         "77": {
@@ -3164,6 +3110,11 @@
         "date": "2026-11-27",
         "seconds": 0,
         "completed": false
+      },
+      {
+        "date": "2026-12-21",
+        "seconds": 0,
+        "completed": false
       }
     ]
   },
@@ -3285,7 +3236,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -4064,7 +4015,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -4141,7 +4092,7 @@
       "speakScores": {},
       "spellIndex": 0,
       "totalSeconds": 0,
-      "unlocked": true,
+      "unlocked": false,
       "weeklyTests": []
     },
     "checkIns": [
@@ -4174,7 +4125,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -4200,7 +4151,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -4262,7 +4213,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -4287,7 +4238,7 @@
       "speakScores": {},
       "spellIndex": 0,
       "totalSeconds": 0,
-      "unlocked": true,
+      "unlocked": false,
       "weeklyTests": []
     },
     "checkIns": [
@@ -4320,7 +4271,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -4357,7 +4308,7 @@
       "speakScores": {},
       "spellIndex": 0,
       "totalSeconds": 0,
-      "unlocked": true,
+      "unlocked": false,
       "weeklyTests": []
     },
     "checkIns": [
@@ -4390,7 +4341,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
@@ -4466,9 +4417,7 @@
       },
       "spellIndex": 49,
       "totalSeconds": 0,
-      "weeklyTests": [],
-      "audioDone": {},
-      "audioDoneDate": {}
+      "weeklyTests": []
     },
     "business": {
       "learned": [],
@@ -4480,14 +4429,7 @@
       "spellIndex": 0,
       "totalSeconds": 0,
       "unlocked": true,
-      "weeklyTests": [],
-      "audioDone": {
-        "1": {
-          "b_1_0": true,
-          "b_1_1": true
-        }
-      },
-      "audioDoneDate": {}
+      "weeklyTests": []
     },
     "checkIns": [
       {
@@ -4534,7 +4476,7 @@
       "weeklyTests": [],
       "monthlyTests": [],
       "totalSeconds": 0,
-      "unlocked": true
+      "unlocked": false
     },
     "checkIns": []
   },
